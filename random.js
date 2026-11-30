@@ -10,8 +10,7 @@ const pages = [
     "page4.html",
     "page5.html",
     "page6.html",
-    "page7.html",
-    "page8.html"
+    "page7.html"
 ];
 
 const STORAGE_KEY = "caregochi_random_page_queue";
