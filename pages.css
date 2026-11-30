@@ -2,42 +2,102 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 body {
-    background-color: #C9ECFF;
-    color: #17466B;
+    background: #D8F0FF;
+    color: #183B56;
     font-family: 'Space Grotesk', sans-serif;
     margin: 0;
+    min-height: 100vh;
 }
 
-/* Headings */
-h1, h2, h3 {
-    font-family: 'Outfit', sans-serif;
-    color: #17466B;
+/* Main layout */
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+    box-sizing: border-box;
+}
+
+.intro {
+    width: 100%;
+    max-width: 760px;
+    padding: 65px 55px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(50, 110, 150, 0.10);
+    box-sizing: border-box;
+}
+
+/* Small introductory text */
+.eyebrow {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
     font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #5485A5;
+    margin-bottom: 22px;
 }
 
 /* Main heading */
-h1 {
-    font-size: clamp(36px, 5vw, 64px);
-    letter-spacing: -1.5px;
-}
-
-/* Paragraphs */
-p {
-    font-family: 'Space Grotesk', sans-serif;
-    color: #244D68;
-    line-height: 1.8;
-}
-
-/* Links */
-a {
-    color: #17466B;
-}
-
-/* Buttons */
-.next-button {
-    background-color: #17466B;
-    color: #FFFFFF;
-    border: 2px solid #17466B;
-    box-shadow: 4px 4px 0 #8AC9ED;
+.intro h1 {
     font-family: 'Outfit', sans-serif;
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    color: #183B56;
+    margin: 0 0 24px;
+}
+
+/* Content */
+.subtitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #45677F;
+    margin-bottom: 38px;
+}
+
+/* Next button */
+.next-button {
+    padding: 13px 30px;
+    background: #183B56;
+    color: white;
+    border: 2px solid #183B56;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0 #9ACDEB;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.next-button:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 #9ACDEB;
+}
+
+.next-button:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .intro {
+        padding: 40px 26px;
+    }
+
+    .intro h1 {
+        letter-spacing: -1px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
 }
