@@ -43,11 +43,11 @@ body {
 
 /* Main heading */
 .intro h1 {
-    font-family: 'Outfit', sans-serif;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     font-size: clamp(42px, 7vw, 76px);
-    font-weight: 700;
-    line-height: 1.05;
-    letter-spacing: -2px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
     color: #183B56;
     margin: 0 0 24px;
 }
