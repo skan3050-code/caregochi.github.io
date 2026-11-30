@@ -23,8 +23,8 @@ body {
 .home {
     min-height: 100vh;
     display: flex;
-    align-items: center;
-    justify-content: center;
+    align-items: flex-start;
+    justify-content: flex-start;
     padding: 60px 8%;
 }
 
@@ -36,6 +36,7 @@ body {
     border: none;
     border-radius: 0;
     box-shadow: none;
+    text-align: left;
 }
 
 /* Eyebrow */
@@ -76,6 +77,7 @@ body {
     line-height: 1.8;
     color: #343434;
     margin-bottom: 38px;
+    text-align: left;
 }
 
 /* Flat button */
@@ -123,6 +125,7 @@ body {
     padding-left: 20px;
     border-left: 3px solid #B7F34A;
     max-width: 620px;
+    text-align: left;
 }
 
 /* Journal heading */
