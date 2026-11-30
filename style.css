@@ -485,8 +485,15 @@ h1 {
 }
 
 
+
+/* =========================
+   RANDOM NEXT BUTTON
+========================= */
+
 .next-button {
+    display: inline-block;
     padding: 13px 28px;
+
     background-color: #39FF14;
     border: 3px solid #000000;
     box-shadow: 4px 4px 0 #000000;
@@ -498,6 +505,7 @@ h1 {
     letter-spacing: 1px;
 
     cursor: pointer;
+
     transition: transform 0.2s ease,
                 box-shadow 0.2s ease;
 }
@@ -507,4 +515,7 @@ h1 {
     box-shadow: 1px 1px 0 #000000;
 }
 
-
+.next-button:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
