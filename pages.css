@@ -1,0 +1,43 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+body {
+    background-color: #C9ECFF;
+    color: #17466B;
+    font-family: 'Space Grotesk', sans-serif;
+    margin: 0;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Outfit', sans-serif;
+    color: #17466B;
+    font-weight: 700;
+}
+
+/* Main heading */
+h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    letter-spacing: -1.5px;
+}
+
+/* Paragraphs */
+p {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #244D68;
+    line-height: 1.8;
+}
+
+/* Links */
+a {
+    color: #17466B;
+}
+
+/* Buttons */
+.next-button {
+    background-color: #17466B;
+    color: #FFFFFF;
+    border: 2px solid #17466B;
+    box-shadow: 4px 4px 0 #8AC9ED;
+    font-family: 'Outfit', sans-serif;
+}
