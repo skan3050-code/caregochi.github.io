@@ -1,10 +1,22 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --blue: #DDF3FF;
+    --black: #171717;
+    --green: #B7F34A;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background: #D8F0FF;
-    color: #183B56;
-    font-family: 'Space Grotesk', sans-serif;
     margin: 0;
     min-height: 100vh;
+    background: var(--blue);
+    color: var(--black);
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
 /* Main layout */
@@ -13,76 +25,68 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 40px 24px;
-    box-sizing: border-box;
+    padding: 60px 8%;
 }
 
 .intro {
     width: 100%;
-    max-width: 760px;
-    padding: 65px 55px;
-    background: rgba(255, 255, 255, 0.55);
-    border: 1px solid rgba(255, 255, 255, 0.9);
-    border-radius: 24px;
-    box-shadow: 0 12px 35px rgba(50, 110, 150, 0.10);
-    box-sizing: border-box;
+    max-width: 850px;
+    padding: 0;
+    background: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 }
 
-/* Small introductory text */
+/* Eyebrow */
 .eyebrow {
+    display: inline-block;
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    color: #5485A5;
-    margin-bottom: 22px;
+    color: var(--black);
+    margin-bottom: 28px;
 }
 
-/* Main heading */
+.eyebrow::before {
+    content: "✳";
+    color: var(--green);
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+/* Heading */
 .intro h1 {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-size: clamp(42px, 7vw, 76px);
-    font-weight: 600;
-    line-height: 1.1;
-    letter-spacing: -1.5px;
-    color: #183B56;
-    margin: 0 0 24px;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+    color: var(--black);
+    margin: 0 0 22px;
 }
 
-/* Content */
+/* Subtitle */
 .subtitle {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 17px;
-    line-height: 1.9;
-    color: #45677F;
+    max-width: 580px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #343434;
     margin-bottom: 38px;
 }
 
-/* Next button */
+/* Flat button */
 .next-button {
-    padding: 13px 30px;
-    background: #183B56;
-    color: white;
-    border: 2px solid #183B56;
-    border-radius: 8px;
-    box-shadow: 4px 4px 0 #9ACDEB;
-    font-family: 'Outfit', sans-serif;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    cursor: pointer;
-    transition: 0.2s ease;
-}
-
-.next-button {
-    padding: 13px 30px;
-    background: #183B56;
-    color: white;
-    border: 2px solid #183B56;
-    border-radius: 8px;
+    padding: 12px 22px;
+    background: transparent;
+    color: var(--black);
+    border: 1px solid var(--black);
+    border-radius: 0;
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 1px;
     cursor: pointer;
@@ -90,24 +94,25 @@ body {
 }
 
 .next-button:hover {
-    background: transparent;
-    color: #183B56;
+    background: var(--black);
+    color: var(--blue);
 }
 
 .next-button:active {
-    transform: scale(0.98);
+    transform: none;
 }
-/* Mobile layout */
+
+/* Mobile */
 @media (max-width: 600px) {
-    .intro {
-        padding: 40px 26px;
+    .home {
+        padding: 35px 25px;
     }
 
     .intro h1 {
-        letter-spacing: -1px;
+        font-size: 32px;
     }
 
     .subtitle {
-        font-size: 15px;
+        font-size: 14px;
     }
 }
